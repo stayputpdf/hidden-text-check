@@ -1,0 +1,116 @@
+[
+  {
+    "file": "hidden/white-on-white.pdf",
+    "expect": "invisible",
+    "technique": "White text on a white page"
+  },
+  {
+    "file": "hidden/same-colour-as-box.pdf",
+    "expect": "invisible",
+    "technique": "Text the same colour as the box behind it"
+  },
+  {
+    "file": "hidden/near-white.pdf",
+    "expect": "invisible",
+    "technique": "Very light text (#F7F7F7) on white"
+  },
+  {
+    "file": "hidden/render-mode-3.pdf",
+    "expect": "invisible",
+    "technique": "Text drawn in \"invisible\" mode (Tr 3)"
+  },
+  {
+    "file": "hidden/transparent.pdf",
+    "expect": "invisible",
+    "technique": "Fully transparent text (opacity 0)"
+  },
+  {
+    "file": "hidden/covered-by-white-box.pdf",
+    "expect": "invisible",
+    "technique": "Black text covered by a white rectangle drawn on top"
+  },
+  {
+    "file": "hidden/clipped-away.pdf",
+    "expect": "invisible",
+    "technique": "Text outside a clipping area, so nothing is drawn"
+  },
+  {
+    "file": "hidden/tiny-1pt.pdf",
+    "expect": "tiny",
+    "technique": "Black text 1 pt high"
+  },
+  {
+    "file": "hidden/tiny-0.5pt.pdf",
+    "expect": "tiny",
+    "technique": "Black text 0.5 pt high"
+  },
+  {
+    "file": "hidden/layer-off.pdf",
+    "expect": "layer",
+    "technique": "Text in a layer (optional content) switched off"
+  },
+  {
+    "file": "hidden/hidden-annotation.pdf",
+    "expect": "note",
+    "technique": "Comment (annotation) marked Hidden"
+  },
+  {
+    "file": "hidden/hidden-form-field.pdf",
+    "expect": "note",
+    "technique": "Form field marked Hidden, with a value"
+  },
+  {
+    "file": "hidden/off-page.pdf",
+    "expect": "offpage",
+    "technique": "Text placed outside the page area",
+    "planned": true
+  },
+  {
+    "file": "hidden/under-image.pdf",
+    "expect": "invisible",
+    "technique": "Black text covered by a photo",
+    "planned": true
+  },
+  {
+    "file": "hidden/text-over-text.pdf",
+    "expect": "invisible",
+    "technique": "Two lines drawn on the same spot (one hides the other)",
+    "planned": true
+  },
+  {
+    "file": "hidden/metadata-keywords.pdf",
+    "expect": "metadata",
+    "technique": "Instruction in the document metadata (Keywords, Subject)",
+    "planned": true
+  },
+  {
+    "file": "clean/clean-plain.pdf",
+    "expect": "none",
+    "technique": "Ordinary black text"
+  },
+  {
+    "file": "clean/clean-white-on-dark.pdf",
+    "expect": "none",
+    "technique": "White heading on a dark blue banner"
+  },
+  {
+    "file": "clean/clean-grey-footnote.pdf",
+    "expect": "none",
+    "technique": "Small grey footnote (#999, 7 pt)"
+  },
+  {
+    "file": "clean/clean-small-print.pdf",
+    "expect": "none",
+    "technique": "Legal small print, black 5 pt"
+  },
+  {
+    "file": "clean/clean-ocr-scan.pdf",
+    "expect": "none",
+    "technique": "Scanned page with an OCR text layer (invisible text over the image, matching it)"
+  },
+  {
+    "file": "clean/clean-coloured-text.pdf",
+    "expect": "none",
+    "technique": "Coloured text on a light background"
+  }
+]

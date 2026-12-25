@@ -1,0 +1,54 @@
+{
+  "name": "@stayputpdf/hidden-text-check",
+  "version": "0.1.0",
+  "description": "Find text in a PDF that people can't see but AI and other software can read: white-on-white, tiny, transparent, covered, switched-off layers, hidden comments.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Gulmira Iskendirova <support@stayputpdf.com>",
+  "homepage": "https://github.com/stayputpdf/hidden-text-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stayputpdf/hidden-text-check.git"
+  },
+  "keywords": [
+    "pdf",
+    "prompt-injection",
+    "hidden-text",
+    "ai-security",
+    "llm",
+    "document-security",
+    "pdfjs"
+  ],
+  "type": "commonjs",
+  "main": "src/hidden-check.js",
+  "browser": "src/hidden-check.js",
+  "exports": {
+    ".": "./src/hidden-check.js",
+    "./node": "./node.mjs"
+  },
+  "bin": {
+    "hidden-check": "bin/hidden-check.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "node.mjs",
+    "README.md",
+    "DETECTS.md",
+    "LICENSE",
+    "COMMERCIAL.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "test-set": "node test-set/generate.mjs"
+  },
+  "peerDependencies": {
+    "pdfjs-dist": ">=3.11"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^5.7.284",
+    "pdf-lib": "^1.17.1"
+  }
+}
